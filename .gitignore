@@ -1,0 +1,38 @@
+# Java/Android
+*.hprof
+*.pyc
+*.class
+.gradle/
+build/
+local.properties
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+*.iml
+*.ipr
+*.iws
+
+# Android Studio / IntelliJ
+.idea/shelf/
+.idea/checkstyle-idea.xml
+.idea/inspectionProfiles/
+.idea/codeStyles/
+
+# Built variants
+**/build/
+
+# Logs
+*.log
+
+# Misc
+.DS_Store
+captures/
+*.bak
+
+# Secrets
+# Note: google-services.json is usually kept out of public repos for security,
+# but for evaluation you may need to include a template or instructions.
+# google-services.json

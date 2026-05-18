@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1075507376618",
+    "project_id": "safety-kavach-44432",
+    "storage_bucket": "safety-kavach-44432.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075507376618:android:1e1de2fff1756475a44293",
+        "android_client_info": {
+          "package_name": "com.safety.safetykavach"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt1IqbVVrvNN9GQs1Apkhjz35usAaBtTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
