@@ -21,12 +21,14 @@ import com.google.ai.client.generativeai.type.content
 import android.graphics.Bitmap
 import java.util.*
 
+import com.safety.safetykavach.BuildConfig
+
 class MainViewModel(application: Application) : AndroidViewModel(application) {
     private val auth = FirebaseAuth.getInstance()
     private val db = FirebaseFirestore.getInstance()
     private val generativeModel = GenerativeModel(
         modelName = "gemini-1.5-flash",
-        apiKey = "AIzaSyDWRI2a-AyLU4efzZsDYSKNHj4CkOA5jAk"
+        apiKey = BuildConfig.GEMINI_API_KEY
     )
     
     private val _isAnalyzingPpe = MutableStateFlow(false)
